@@ -1,1 +1,0 @@
-import{O as e,t}from"./jsx-runtime-D5yNHopV.js";var n=t(),r=e(function(){return(0,n.jsx)(`div`,{className:`flex flex-col items-center gap-6`,children:`Hi`})});export{r as default};
