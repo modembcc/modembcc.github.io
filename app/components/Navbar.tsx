@@ -2,8 +2,8 @@ import { NavLink } from "react-router";
 
 export default function Navbar() {
   const links = [
-    { name: "Home", to: "/" },
-    { name: "About Me", to: "/about" },
+    { name: "About Me", to: "/" },
+    { name: "Blogs", to: "/blogs" },
     { name: "My Projects", to: "/project" },
   ];
 
@@ -13,6 +13,7 @@ export default function Navbar() {
         <NavLink
           key={link.to}
           to={link.to}
+          end={link.to === "/"}
           className={({ isActive }) =>
             isActive
               ? "font-semibold text-blue-700"
