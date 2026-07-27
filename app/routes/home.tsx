@@ -109,9 +109,9 @@ export default function Home() {
               Software Engineer — full-stack, cloud &amp; data
             </p>
             <p className="sub">
-              B.S. Computer Science candidate at NUS (May 2026, expected). Spent
-              internships across cloud/SIEM tooling, MLOps pipelines, and
-              e-commerce frontends. Goes by Modem.
+              B.S. Computer Science from NUS (May 2026). Spent internships
+              across cloud/SIEM tooling, MLOps pipelines, and e-commerce
+              frontends. Goes by Modem.
             </p>
           </div>
         </header>
